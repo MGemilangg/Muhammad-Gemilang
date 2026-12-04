@@ -239,8 +239,8 @@ java Main
 
 ## 👤 Pembuat
 
-- Nama: _isi nama kamu_
-- NIM: _isi NIM kamu_
+- Nama: _Muhammad Gemilang_
+- NIM: _2609076049_
 - Mata Kuliah: Algoritma dan Pemrograman
 ````
 ````
